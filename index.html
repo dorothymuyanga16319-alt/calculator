@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="calculator" aria-label="Scientific calculator">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">C</span>
+        <span>CALCULATOR</span>
+      </div>
+      <button class="mode-toggle" id="angleMode" type="button" aria-label="Toggle angle mode">
+        DEG
+      </button>
+    </header>
+
+    <section class="display" aria-live="polite">
+      <div class="history" id="history"></div>
+      <output class="result" id="display">0</output>
+    </section>
+
+    <section class="keyboard" id="keyboard">
+      <button class="key function" data-action="clear">AC</button>
+      <button class="key function" data-value="(">(</button>
+      <button class="key function" data-value=")">)</button>
+      <button class="key operator" data-action="backspace" aria-label="Backspace">&#9003;</button>
+
+      <button class="key function" data-value="sin(">sin</button>
+      <button class="key function" data-value="cos(">cos</button>
+      <button class="key function" data-value="tan(">tan</button>
+      <button class="key operator" data-value="/">&#247;</button>
+
+      <button class="key function" data-value="ln(">ln</button>
+      <button class="key function" data-value="log(">log</button>
+      <button class="key function" data-value="sqrt(">sqrt</button>
+      <button class="key operator" data-value="*">&#215;</button>
+
+      <button class="key" data-value="7">7</button>
+      <button class="key" data-value="8">8</button>
+      <button class="key" data-value="9">9</button>
+      <button class="key operator" data-value="-">&#8722;</button>
+
+      <button class="key" data-value="4">4</button>
+      <button class="key" data-value="5">5</button>
+      <button class="key" data-value="6">6</button>
+      <button class="key operator" data-value="+">+</button>
+
+      <button class="key" data-value="1">1</button>
+      <button class="key" data-value="2">2</button>
+      <button class="key" data-value="3">3</button>
+      <button class="key function" data-value="^">x<sup>y</sup></button>
+
+      <button class="key" data-value="0">0</button>
+      <button class="key" data-value=".">.</button>
+      <button class="key function" data-value="pi">pi</button>
+      <button class="key equals" data-action="equals">=</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
